@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100">
+<defs><radialGradient id="halo"><stop stop-color="#dfff62"/><stop offset=".72" stop-color="#c7ff36"/><stop offset="1" stop-color="#c7ff36" stop-opacity="0"/></radialGradient><linearGradient id="coat" x2="1" y2="1"><stop stop-color="#30352d"/><stop offset=".5" stop-color="#090b09"/><stop offset="1" stop-color="#20251c"/></linearGradient></defs>
+<ellipse cx="450" cy="470" rx="380" ry="410" fill="url(#halo)" opacity=".22"/>
+<g fill="none" stroke="#c7ff36" opacity=".25"><circle cx="450" cy="470" r="380"/><ellipse cx="450" cy="470" rx="410" ry="235" transform="rotate(-28 450 470)"/></g>
+<!-- shoulders and jacket --> <path d="M70 1100Q105 810 255 710L345 650 560 650 665 710Q825 800 870 1100Z" fill="url(#coat)" stroke="#c7ff36" stroke-width="5"/>
+<path d="M250 730Q330 790 385 1100M650 730Q570 820 525 1100" fill="none" stroke="#60665a" stroke-width="12"/>
+<path d="M340 700L450 830 565 700 625 1100H270Z" fill="#10130f" stroke="#333a2e" stroke-width="5"/>
+<path d="M435 760L450 1100" stroke="#c7ff36" stroke-width="7" opacity=".8"/>
+<!-- neck and face --> <path d="M365 510L370 690Q450 760 535 680L525 505Z" fill="#b7b0a0"/>
+<path d="M330 340Q350 180 500 210Q635 250 590 460Q565 580 460 600Q345 570 320 460Z" fill="#d1c9b8" stroke="#111" stroke-width="10"/>
+<path d="M325 400Q300 250 390 170Q500 90 600 205Q675 290 595 420L560 340Q510 390 460 360Q410 330 370 390L350 500Z" fill="#080a09" stroke="#20251b" stroke-width="12"/>
+<path d="M345 300Q290 170 410 120Q520 65 610 170Q680 250 620 340Q585 270 540 240Q470 300 385 270Z" fill="#080a09"/>
+<g fill="none" stroke="#c7ff36" stroke-width="9" stroke-linecap="round"><path d="M350 210Q290 150 345 105M390 175Q365 95 430 70M520 165Q580 95 620 150M580 220Q660 180 650 255"/></g>
+<!-- eyes, nose, expression --> <path d="M365 400Q405 375 438 400M495 395Q530 375 558 394" stroke="#111" stroke-width="12" fill="none"/><path d="M455 405L440 465 470 472" stroke="#887f72" stroke-width="8" fill="none"/><path d="M420 515Q465 535 510 510" stroke="#302d29" stroke-width="8" fill="none"/>
+<!-- headphones --> <path d="M330 430Q300 300 420 265Q540 220 600 350Q620 400 600 455" fill="none" stroke="#111" stroke-width="32"/><rect x="305" y="390" width="70" height="150" rx="28" fill="#080a09" stroke="#c7ff36" stroke-width="8"/><rect x="570" y="380" width="75" height="155" rx="28" fill="#080a09" stroke="#c7ff36" stroke-width="8"/><circle cx="338" cy="465" r="19" fill="#c7ff36"/><circle cx="607" cy="455" r="20" fill="#c7ff36"/>
+<!-- hoodie folds --> <path d="M255 710Q315 630 365 620L440 700 360 810 290 780M650 715Q590 635 535 620L470 700 550 820 630 785" fill="#171b14" stroke="#6e7562" stroke-width="7"/>
+<path d="M170 880L260 830M700 860L790 920M305 980L390 1015M590 980L680 1010" stroke="#c7ff36" stroke-width="7" opacity=".7"/>
+</svg>
