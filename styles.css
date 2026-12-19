@@ -29,3 +29,10 @@ body{cursor:none}
 
 /* Detailed anime portrait asset sizing */
 .visual .avatar{width:100%;height:104%;bottom:-4%;object-fit:contain;object-position:center bottom;mix-blend-mode:screen;filter:drop-shadow(0 0 30px #c7ff3638);z-index:2}
+
+/* Layering fix: keep the lime planet behind the character */
+.hero-visual.visual{isolation:isolate}
+.visual .planet{z-index:0!important;pointer-events:none}
+.visual .orbit{z-index:1}
+.visual .avatar{z-index:3!important;mix-blend-mode:normal!important;position:absolute}
+.visual .hud,.visual .cross,.visual .wire{z-index:4}
