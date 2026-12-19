@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#202b12"/><stop offset="1" stop-color="#070907"/></linearGradient><radialGradient id="glow"><stop stop-color="#c7ff36" stop-opacity=".65"/><stop offset="1" stop-color="#c7ff36" stop-opacity="0"/></radialGradient></defs>
+<rect width="900" height="1100" fill="url(#bg)"/><circle cx="450" cy="470" r="390" fill="url(#glow)"/>
+<g fill="none" stroke="#c7ff36" opacity=".38"><circle cx="450" cy="470" r="330"/><ellipse cx="450" cy="470" rx="390" ry="220" transform="rotate(-28 450 470)"/><path d="M0 180H900M0 920H900M120 0V1100M780 0V1100"/></g>
+<path d="M450 160 730 850H615L450 430 285 850H170Z" fill="#c7ff36" opacity=".9"/><path d="M345 650H555L600 760H300Z" fill="#10150b"/><path d="M450 210 640 810H575L450 450 325 810H260Z" fill="#10150b"/>
+<circle cx="450" cy="520" r="74" fill="#080908" stroke="#c7ff36" stroke-width="3"/><path d="M415 520h70M450 485v70" stroke="#c7ff36" stroke-width="4"/>
+<g fill="#c7ff36" font-family="monospace" font-size="22" letter-spacing="5"><text x="48" y="70">ANSHU.EXE / DIGITAL FORM</text><text x="48" y="1040">EXPERIMENT · BUILD · REPEAT</text><text x="700" y="70">001 / A</text></g>
+</svg>
