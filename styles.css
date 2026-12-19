@@ -26,3 +26,6 @@ body{cursor:none}
 @media(max-width:900px){.hero{grid-template-columns:25px 1fr;padding:7vh 7vw 80px}.hero-visual.visual{grid-column:2;grid-row:2;min-height:470px;height:65vh}.visual .planet{width:min(62vw,380px)}.visual .avatar{width:100%}}
 @media(max-width:600px){body{cursor:auto}.cursor-dot{display:none}.hero{display:flex;flex-direction:column;align-items:stretch;padding:60px 7vw 90px}.side-index{display:none}.hero-copy{width:100%}.hero h1{font-size:22vw;margin:35px 0 25px}.hero h2{font-size:10vw}.hero-visual.visual{width:100%;min-height:420px;height:115vw;margin-top:20px}.visual .planet{width:68vw}.visual .avatar{height:100%;width:110%}.visual .hud-left{left:-2%;top:20%}.visual .hud-right{right:-2%;top:32%}.visual .hud-bottom{bottom:5%}.hero-meta{font-size:7px;left:7vw;right:7vw}}
 @media(prefers-reduced-motion:reduce){.visual .planet,.visual .orbit,.visual .avatar,.visual .hud-left,.visual .cross,.visual .wire{animation:none!important}}
+
+/* Detailed anime portrait asset sizing */
+.visual .avatar{width:100%;height:104%;bottom:-4%;object-fit:contain;object-position:center bottom;mix-blend-mode:screen;filter:drop-shadow(0 0 30px #c7ff3638);z-index:2}
